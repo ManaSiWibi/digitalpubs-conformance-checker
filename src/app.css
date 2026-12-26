@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  --muted: light-dark(#555, #aaa);
+  --pass: light-dark(#146c2e, #6dd58c);
+  --fail: light-dark(#b3261e, #ffb4ab);
+  --warn: light-dark(#8a5300, #ffb95c);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.drop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 2.5rem 1rem;
+  border: 2px dashed var(--muted);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.drop.dragging {
+  border-color: var(--pass);
+}
+
+article {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--muted);
+}
+
+summary {
+  cursor: pointer;
+  padding: 0.25rem 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.pass {
+  color: var(--pass);
+}
+
+.fail,
+.fatal,
+.error {
+  color: var(--fail);
+}
+
+.warning {
+  color: var(--warn);
+}
