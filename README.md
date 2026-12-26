@@ -33,6 +33,9 @@ with compression on. The first visit downloads both checkers, about 14 MB compre
 The PDF checker needs WebAssembly exception handling with `exnref` (recent Chrome, Firefox and Safari).
 
 ## Licence limits
+The Unlicense in `LICENSE` covers this project's own code only. EPUBCheck, veraPDF and everything else it depends on
+keep their own licences.
+
 
 The veraPDF binary contains Oracle's GraalVM runtime under the GraalVM Free Terms and Conditions: free to use and
 redistribute unmodified, **but not as part of something a fee is charged for**. Replace the PDF engine before
