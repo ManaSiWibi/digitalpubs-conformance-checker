@@ -1,0 +1,29 @@
+{
+  "name": "digitalpubs-conformance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bunx --bun vite",
+    "build": "bunx --bun vite build",
+    "preview": "bunx --bun vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "bun test src",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@typfolio/verapdf-wasm": "0.1.0",
+    "epubcheck-standalone": "5.4.0-build3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/bun": "^1.5.0",
+    "fflate": "^0.8.4",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "6",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "workbox-window": "^7.4.1"
+  }
+}
